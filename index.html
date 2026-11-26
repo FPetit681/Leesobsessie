@@ -309,6 +309,14 @@
     transition: transform 0.18s;
   }
   .upcoming-item:hover{ transform: translateY(-2px); }
+  .upcoming + .upcoming{ margin-top: 12px; }
+  .upcoming-note{
+    margin: 14px 0 0;
+    padding: 0 4px;
+    font-size: 0.88rem;
+    font-style: italic;
+    color: var(--text-dim);
+  }
 
   /* ---------- Intro ---------- */
   section.intro{
@@ -608,6 +616,13 @@
       
       <span class="upcoming-item">📅 Maandag 14 december, 19.30 uur</span>
     </div>
+
+    <div class="upcoming">
+      <span class="upcoming-label">Begin 2027 lezen we:</span>
+      <span class="upcoming-item">📖 <em>Tot alles in beweging komt</em> — Ester Naomi Perquin</span>
+    </div>
+
+    <p class="upcoming-note">🗓️ Er wordt gewerkt aan een overzicht van de leesclubdata voor 2027. Binnenkort meer!</p>
   </div>
 </section>
 
